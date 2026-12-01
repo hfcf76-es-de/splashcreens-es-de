@@ -8,7 +8,7 @@
 
 [PopDeck](https://github.com/hfcf76-es-de/popdeck-es-de.git)
 
-[Psndora's Box ES Remix](https://github.com/hfcf76-es-de/pandoraremix-es-de.git)
+[Pandora's Box ES Remix](https://github.com/hfcf76-es-de/pandoraremix-es-de.git)
 
 
 ## How to use
